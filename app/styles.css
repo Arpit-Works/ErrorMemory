@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#modes {
+  @apply inline-grid grid-cols-2 rounded-xl bg-stone-100 p-1;
+}
+#modes a {
+  @apply flex items-center justify-center rounded-lg px-2 py-2 text-center text-sm font-semibold text-stone-600 hover:text-orange-800 sm:px-5;
+}
+#modes a[aria-current="page"] {
+  @apply bg-white text-orange-800 shadow-sm;
+}
