@@ -18,3 +18,14 @@
 - Review confirmed that the schema separates hypotheses from confirmed resolutions. Composite foreign keys prevent feedback from referencing the wrong issue. No submission endpoint is enabled.
 - Result is a working preview. Masking, validation and real inputs are pending. The schema initializes new databases and has no migration mechanism yet.
 - Suggested commit is `chore: initialize ErrorMemory application and project documentation`.
+
+## 2026-12-26 · Milestone 2 — Masking and input validation
+
+- Model was GPT-6 (Codex). Reasoning effort is unknown.
+- User approved Milestone 2. No user file edits observed during the task.
+- Codex added shared redaction, bounded UTF-8 input validation, local plain-text preview routes, paste and file controls, documentation and privacy tests. No new dependencies.
+- Review found missed DB_PASS assignments and IPv6 addresses after a colon. Both have regression coverage. Pattern matching still has false positives and false negatives.
+- Focused pytest run passed 44 tests. Full suite passed 49 tests. The frontend build, JavaScript syntax check and git diff check passed. Tailwind warned about outdated browser compatibility data.
+- Browser checks confirmed fictional traceback masking and preview clearing on mode changes. Upload bodies and rejection paths were tested through HTTPX, without driving the browser file picker.
+- Result is a local masked preview with no submission persistence. Next milestone is traceback parsing and fingerprinting, pending approval.
+- Suggested commit is `feat: add shared secret masking and safe input validation`.
